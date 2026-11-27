@@ -46,8 +46,8 @@ curl https://atmorouter.dev/v1/chat/completions \
 
 | Path | Status | What it is |
 |---|---|---|
-| [`packages/sdk`](packages/sdk) | Planned in this repo | TypeScript SDK for the gateway |
-| [`packages/cli`](packages/cli) | Planned in this repo | Thin MIT CLI (`models`, `check-key`) |
+| [`packages/sdk`](packages/sdk) | Ready | TypeScript SDK for the gateway |
+| [`packages/cli`](packages/cli) | Ready | Thin MIT CLI (`models`, `check-key`) |
 | [`integrations/vscode`](integrations/vscode) | Planned in this repo | VS Code / Open VSX extension (not yet published to the marketplaces) |
 | [`integrations/n8n`](integrations/n8n) | Planned in this repo | Community node (not submitted for n8n verification) |
 | [`integrations/dify`](integrations/dify) | Planned in this repo | Model-provider plugin (not submitted to the Dify Marketplace) |
@@ -57,13 +57,22 @@ curl https://atmorouter.dev/v1/chat/completions \
 | [`examples/askcode`](examples/askcode) | Planned in this repo | Single-file semantic code-search CLI |
 | [`docs/`](docs) | Ready | Cookbook, Claude Code guide, helper notes, gateway picker |
 
-Packages will land in subsequent commits on this branch. Until a path exists, the links above 404 — start from this README and `docs/`.
+The TypeScript SDK and CLI are ready to build from source in this repository. They are not published to npm yet. Other integrations will land in later commits; until a path exists, those table links 404.
 
 ## Configure your tools
 
 Copy-paste configs and official-helper commands for Cursor, VS Code, Cline, Roo, Continue, Claude Code, Aider, Open WebUI, SillyTavern, OpenCode, and Codex live in the [cookbook](docs/cookbook/README.md). The [Claude Code guide](docs/claude-code.md) is the longer walkthrough.
 
 A built-in OpenAI-compatible credential is enough for [n8n](docs/integrations/n8n.md), [Dify](docs/integrations/dify.md), and [Flowise](docs/integrations/flowise.md) today. Branded plugins in this repo are for discoverability and a pre-filled catalog.
+
+## From source
+
+```bash
+pnpm install
+pnpm --filter @atmorouter/sdk build
+pnpm --filter @atmorouter/cli build
+pnpm --filter @atmorouter/cli exec atmorouter models --search claude
+```
 
 ## Development
 

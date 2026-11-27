@@ -1,0 +1,35 @@
+{
+  "name": "@atmorouter/cli",
+  "version": "0.1.0",
+  "description": "Thin CLI for the AtmoRouter catalog and key check. Agent configuration stays with @atmorouter/helper.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "atmorouter": "./dist/cli.js"
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "lint": "tsc -p tsconfig.json --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BeckleyTenriajeng/atmorouter-ecosystem.git",
+    "directory": "packages/cli"
+  },
+  "homepage": "https://github.com/BeckleyTenriajeng/atmorouter-ecosystem/tree/main/packages/cli",
+  "keywords": ["atmorouter", "cli", "llm"],
+  "dependencies": {
+    "@atmorouter/sdk": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "@atmorouter/sdk",
+  "version": "0.1.0",
+  "description": "TypeScript client for the AtmoRouter OpenAI- and Anthropic-compatible gateway",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:live": "vitest run --config vitest.live.config.ts",
+    "lint": "tsc -p tsconfig.json --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BeckleyTenriajeng/atmorouter-ecosystem.git",
+    "directory": "packages/sdk"
+  },
+  "homepage": "https://github.com/BeckleyTenriajeng/atmorouter-ecosystem/tree/main/packages/sdk",
+  "keywords": ["atmorouter", "openai-compatible", "anthropic", "llm", "sdk"],
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4"
+  }
+}
