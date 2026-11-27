@@ -102,8 +102,21 @@ jobs:
           set -euo pipefail
           DIR="${{ steps.pack.outputs.dir }}"
           cd "$DIR"
-          TARBALL="$(pnpm pack --pack-destination "$RUNNER_TEMP")"
-          echo "Packed ${TARBALL}"
+          # --json so we get a real path; default pnpm pack stdout is a report.
+          TARBALL="$(pnpm pack --pack-destination "$RUNNER_TEMP" --json | node -e "
+            let s = '';
+            process.stdin.on('data', (d) => { s += d; });
+            process.stdin.on('end', () => {
+              const j = JSON.parse(s);
+              if (!j.filename) {
+                console.error('pnpm pack --json did not include filename');
+                process.exit(1);
+              }
+              process.stdout.write(j.filename);
+            });
+          ")"
+          echo "Packed tarball path is set"
+          test -f "$TARBALL"
           # OIDC is tried first when id-token: write is granted. NODE_AUTH_TOKEN
           # is only needed to create a brand-new package name.
           npm publish "$TARBALL" --provenance --access public
