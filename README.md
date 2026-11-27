@@ -52,12 +52,12 @@ curl https://atmorouter.dev/v1/chat/completions \
 | [`integrations/n8n`](integrations/n8n) | Ready (not published) | Community node (not submitted for n8n verification) |
 | [`integrations/dify`](integrations/dify) | Ready (local .difypkg, not submitted) | Model-provider plugin (not submitted to the Dify Marketplace) |
 | [`integrations/hermes`](integrations/hermes) | Ready | Hermes Agent model-provider plugin |
-| [`integrations/flowise`](integrations/flowise) | Planned in this repo | Docs plus a reference node for community forks |
+| [`integrations/flowise`](integrations/flowise) | Ready | Docs plus a reference node for community forks |
 | [`tools/price-tracker`](tools/price-tracker) | Ready | Weekly public-API price snapshot vs OpenRouter |
-| [`examples/askcode`](examples/askcode) | Planned in this repo | Single-file semantic code-search CLI |
+| [`examples/askcode`](examples/askcode) | Ready | Single-file semantic code-search CLI |
 | [`docs/`](docs) | Ready | Cookbook, Claude Code guide, helper notes, gateway picker |
 
-The TypeScript SDK and CLI are ready to build from source in this repository. They are not published to npm yet. Other integrations will land in later commits; until a path exists, those table links 404.
+The packages above are built from source in this repository. The SDK, CLI, and n8n node are not published to npm yet. The VS Code extension and Dify plugin have local packages only and are not on the public marketplaces.
 
 ## Configure your tools
 

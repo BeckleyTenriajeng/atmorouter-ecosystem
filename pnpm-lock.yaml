@@ -8,7 +8,18 @@ importers:
 
   .: {}
 
+  examples/askcode: {}
+
   integrations/dify: {}
+
+  integrations/flowise:
+    devDependencies:
+      typescript:
+        specifier: ^5.8.3
+        version: 5.9.3
+      vitest:
+        specifier: ^3.1.4
+        version: 3.2.7(@types/node@22.20.7)
 
   integrations/hermes: {}
 

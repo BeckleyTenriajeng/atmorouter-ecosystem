@@ -1,0 +1,17 @@
+{
+  "name": "@atmorouter/flowise-node",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Reference Flowise chat-model node for AtmoRouter. Upstream Flowise is archived; use the built-in OpenAI Custom Model node, or drop this into a fork.",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4"
+  }
+}
