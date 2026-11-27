@@ -36,6 +36,8 @@ importers:
         specifier: ^3.1.4
         version: 3.2.7(@types/node@22.20.7)
 
+  tools/price-tracker: {}
+
 packages:
 
   '@esbuild/aix-ppc64@0.28.2':

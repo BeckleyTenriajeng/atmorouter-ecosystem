@@ -53,7 +53,7 @@ curl https://atmorouter.dev/v1/chat/completions \
 | [`integrations/dify`](integrations/dify) | Planned in this repo | Model-provider plugin (not submitted to the Dify Marketplace) |
 | [`integrations/hermes`](integrations/hermes) | Planned in this repo | Hermes Agent model-provider plugin |
 | [`integrations/flowise`](integrations/flowise) | Planned in this repo | Docs plus a reference node for community forks |
-| [`tools/price-tracker`](tools/price-tracker) | Planned in this repo | Weekly public-API price snapshot vs OpenRouter |
+| [`tools/price-tracker`](tools/price-tracker) | Ready | Weekly public-API price snapshot vs OpenRouter |
 | [`examples/askcode`](examples/askcode) | Planned in this repo | Single-file semantic code-search CLI |
 | [`docs/`](docs) | Ready | Cookbook, Claude Code guide, helper notes, gateway picker |
 

@@ -1,0 +1,12 @@
+{
+  "name": "@atmorouter/price-tracker",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Weekly public-API price snapshot: AtmoRouter vs OpenRouter",
+  "license": "MIT",
+  "scripts": {
+    "test": "python3 -m unittest discover -s tests -v",
+    "fetch": "python3 scripts/fetch_prices.py",
+    "render": "python3 scripts/render_readme.py"
+  }
+}

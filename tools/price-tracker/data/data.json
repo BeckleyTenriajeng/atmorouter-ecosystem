@@ -1,0 +1,2265 @@
+{
+  "generated_at": "2026-11-27T14:49:22Z",
+  "sources": {
+    "atmorouter": "https://atmorouter.dev/api/dashboard/catalog",
+    "openrouter": "https://openrouter.ai/api/v1/models"
+  },
+  "models": [
+    {
+      "id": "zai/glm-5.3-flash",
+      "family": "Z.AI",
+      "atmorouter": {
+        "input_per_m": 0.000375,
+        "output_per_m": 0.00125,
+        "blended_per_m": 0.000594,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 99.8,
+      "openrouter": {
+        "id": "z-ai/glm-5.3-flash",
+        "input_per_m": 0.15,
+        "output_per_m": 0.5,
+        "blended_per_m": 0.2375
+      }
+    },
+    {
+      "id": "mm/MiniMax-M3.1-Flash",
+      "family": "MM",
+      "atmorouter": {
+        "input_per_m": 0.000375,
+        "output_per_m": 0.0015,
+        "blended_per_m": 0.000656,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "mm/MiniMax-M3.1-Flash-Preview",
+      "family": "MM",
+      "atmorouter": {
+        "input_per_m": 0.000375,
+        "output_per_m": 0.0015,
+        "blended_per_m": 0.000656,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "zai/glm-4.6v",
+      "family": "Z.AI",
+      "atmorouter": {
+        "input_per_m": 0.00075,
+        "output_per_m": 0.00225,
+        "blended_per_m": 0.001125,
+        "context_length": 200000
+      },
+      "vs_openrouter_pct": 99.8,
+      "openrouter": {
+        "id": "z-ai/glm-4.6v",
+        "input_per_m": 0.3,
+        "output_per_m": 0.9,
+        "blended_per_m": 0.45
+      }
+    },
+    {
+      "id": "mm/MiniMax-M2.5",
+      "family": "MM",
+      "atmorouter": {
+        "input_per_m": 0.00075,
+        "output_per_m": 0.003,
+        "blended_per_m": 0.001313,
+        "context_length": 204800
+      }
+    },
+    {
+      "id": "mm/MiniMax-M2.7",
+      "family": "MM",
+      "atmorouter": {
+        "input_per_m": 0.00075,
+        "output_per_m": 0.003,
+        "blended_per_m": 0.001313,
+        "context_length": 204800
+      }
+    },
+    {
+      "id": "mm/MiniMax-M3",
+      "family": "MM",
+      "atmorouter": {
+        "input_per_m": 0.00075,
+        "output_per_m": 0.003,
+        "blended_per_m": 0.001313,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "mm/MiniMax-M2.5-highspeed",
+      "family": "MM",
+      "atmorouter": {
+        "input_per_m": 0.0015,
+        "output_per_m": 0.006,
+        "blended_per_m": 0.002625,
+        "context_length": 204800
+      }
+    },
+    {
+      "id": "mm/MiniMax-M2.7-highspeed",
+      "family": "MM",
+      "atmorouter": {
+        "input_per_m": 0.0015,
+        "output_per_m": 0.006,
+        "blended_per_m": 0.002625,
+        "context_length": 204800
+      }
+    },
+    {
+      "id": "mmcn/MiniMax-M2.5-highspeed",
+      "family": "MMCN",
+      "atmorouter": {
+        "input_per_m": 0.0015,
+        "output_per_m": 0.006,
+        "blended_per_m": 0.002625,
+        "context_length": 204800
+      }
+    },
+    {
+      "id": "zai/glm-5.3",
+      "family": "Z.AI",
+      "atmorouter": {
+        "input_per_m": 0.0035,
+        "output_per_m": 0.011,
+        "blended_per_m": 0.005375,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 98.7,
+      "openrouter": {
+        "id": "z-ai/glm-5.3",
+        "input_per_m": 0.0699,
+        "output_per_m": 1.4,
+        "blended_per_m": 0.402425
+      }
+    },
+    {
+      "id": "zai/glm-5.4",
+      "family": "Z.AI",
+      "atmorouter": {
+        "input_per_m": 0.0035,
+        "output_per_m": 0.011,
+        "blended_per_m": 0.005375,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "mv/mistral-medium-3-5",
+      "family": "MV",
+      "atmorouter": {
+        "input_per_m": 0.00375,
+        "output_per_m": 0.01875,
+        "blended_per_m": 0.0075,
+        "context_length": 262144
+      },
+      "vs_openrouter_pct": 99.8,
+      "openrouter": {
+        "id": "mistralai/mistral-medium-3-5",
+        "input_per_m": 1.5,
+        "output_per_m": 7.5,
+        "blended_per_m": 3.0
+      }
+    },
+    {
+      "id": "mv/zai-glm-5-3-flash",
+      "family": "MV",
+      "atmorouter": {
+        "input_per_m": 0.004875,
+        "output_per_m": 0.01625,
+        "blended_per_m": 0.007719,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "cb/deepseek-v4.1-flash-sg",
+      "family": "CodeBuddy",
+      "atmorouter": {
+        "input_per_m": 0.00675,
+        "output_per_m": 0.027,
+        "blended_per_m": 0.011813,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "cc/claude-haiku-5-5",
+      "family": "Claude Code",
+      "atmorouter": {
+        "input_per_m": 0.007,
+        "output_per_m": 0.035,
+        "blended_per_m": 0.014,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "cx/gpt-6-luna",
+      "family": "Codex",
+      "atmorouter": {
+        "input_per_m": 0.0075,
+        "output_per_m": 0.0375,
+        "blended_per_m": 0.015,
+        "context_length": 400000
+      },
+      "vs_openrouter_pct": 92.5,
+      "openrouter": {
+        "id": "openai/gpt-6-luna",
+        "input_per_m": 0.1,
+        "output_per_m": 0.5,
+        "blended_per_m": 0.2
+      }
+    },
+    {
+      "id": "nebula/glm-5.3-flash",
+      "family": "Nebula",
+      "atmorouter": {
+        "input_per_m": 0.01,
+        "output_per_m": 0.03,
+        "blended_per_m": 0.015,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 93.7,
+      "openrouter": {
+        "id": "z-ai/glm-5.3-flash",
+        "input_per_m": 0.15,
+        "output_per_m": 0.5,
+        "blended_per_m": 0.2375
+      }
+    },
+    {
+      "id": "cb/glm-5.3-flash",
+      "family": "CodeBuddy",
+      "atmorouter": {
+        "input_per_m": 0.010125,
+        "output_per_m": 0.03375,
+        "blended_per_m": 0.016031,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 93.2,
+      "openrouter": {
+        "id": "z-ai/glm-5.3-flash",
+        "input_per_m": 0.15,
+        "output_per_m": 0.5,
+        "blended_per_m": 0.2375
+      }
+    },
+    {
+      "id": "cb/hy3",
+      "family": "CodeBuddy",
+      "atmorouter": {
+        "input_per_m": 0.00945,
+        "output_per_m": 0.03915,
+        "blended_per_m": 0.016875,
+        "context_length": 192000
+      },
+      "vs_openrouter_pct": 92.7,
+      "openrouter": {
+        "id": "tencent/hy3",
+        "input_per_m": 0.132,
+        "output_per_m": 0.528,
+        "blended_per_m": 0.231
+      }
+    },
+    {
+      "id": "cb/deepseek-v4.1-flash",
+      "family": "CodeBuddy",
+      "atmorouter": {
+        "input_per_m": 0.010125,
+        "output_per_m": 0.0405,
+        "blended_per_m": 0.017719,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 80.0,
+      "openrouter": {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "input_per_m": 0.0507,
+        "output_per_m": 0.2028,
+        "blended_per_m": 0.088725
+      }
+    },
+    {
+      "id": "cb/minimax-m3.1-flash",
+      "family": "CodeBuddy",
+      "atmorouter": {
+        "input_per_m": 0.010125,
+        "output_per_m": 0.0405,
+        "blended_per_m": 0.017719,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 93.2,
+      "openrouter": {
+        "id": "minimax/minimax-m3.1-flash",
+        "input_per_m": 0.15,
+        "output_per_m": 0.6,
+        "blended_per_m": 0.2625
+      }
+    },
+    {
+      "id": "nebula/deepseek-v4.1-flash-1017",
+      "family": "Nebula",
+      "atmorouter": {
+        "input_per_m": 0.01,
+        "output_per_m": 0.05,
+        "blended_per_m": 0.02,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 92.4,
+      "openrouter": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "input_per_m": 0.15,
+        "output_per_m": 0.6,
+        "blended_per_m": 0.2625
+      }
+    },
+    {
+      "id": "mv/deepseek-v4-1-flash-1017",
+      "family": "MV",
+      "atmorouter": {
+        "input_per_m": 0.01425,
+        "output_per_m": 0.057,
+        "blended_per_m": 0.024938,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "mv/zai-glm-5-3",
+      "family": "MV",
+      "atmorouter": {
+        "input_per_m": 0.0175,
+        "output_per_m": 0.055,
+        "blended_per_m": 0.026875,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "ag/gemini-3.8-flash-high",
+      "family": "Antigravity",
+      "atmorouter": {
+        "input_per_m": 0.016875,
+        "output_per_m": 0.084375,
+        "blended_per_m": 0.03375,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "cx/gpt-5.6-luna",
+      "family": "Codex",
+      "atmorouter": {
+        "input_per_m": 0.015,
+        "output_per_m": 0.09,
+        "blended_per_m": 0.03375,
+        "context_length": 400000
+      },
+      "vs_openrouter_pct": 92.5,
+      "openrouter": {
+        "id": "openai/gpt-5.6-luna",
+        "input_per_m": 0.2,
+        "output_per_m": 1.2,
+        "blended_per_m": 0.45
+      }
+    },
+    {
+      "id": "nebula/gpt-5.6-terra",
+      "family": "Nebula",
+      "atmorouter": {
+        "input_per_m": 0.03,
+        "output_per_m": 0.05,
+        "blended_per_m": 0.035,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 99.2,
+      "openrouter": {
+        "id": "openai/gpt-5.6-terra",
+        "input_per_m": 2.0,
+        "output_per_m": 12.0,
+        "blended_per_m": 4.5
+      }
+    },
+    {
+      "id": "cb/minimax-m3",
+      "family": "CodeBuddy",
+      "atmorouter": {
+        "input_per_m": 0.02025,
+        "output_per_m": 0.081,
+        "blended_per_m": 0.035437,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 93.2,
+      "openrouter": {
+        "id": "minimax/minimax-m3",
+        "input_per_m": 0.3,
+        "output_per_m": 1.2,
+        "blended_per_m": 0.525
+      }
+    },
+    {
+      "id": "mmcn/MiniMax-M3.1-Flash",
+      "family": "MMCN",
+      "atmorouter": {
+        "input_per_m": 0.0225,
+        "output_per_m": 0.09,
+        "blended_per_m": 0.039375,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "mmcn/MiniMax-M3.1-Flash-Preview",
+      "family": "MMCN",
+      "atmorouter": {
+        "input_per_m": 0.0225,
+        "output_per_m": 0.09,
+        "blended_per_m": 0.039375,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "nebula/gemini-3.8-flash",
+      "family": "Nebula",
+      "atmorouter": {
+        "input_per_m": 0.04,
+        "output_per_m": 0.04,
+        "blended_per_m": 0.04,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 97.6,
+      "openrouter": {
+        "id": "google/gemini-3.8-flash",
+        "input_per_m": 0.825,
+        "output_per_m": 4.125,
+        "blended_per_m": 1.65
+      }
+    },
+    {
+      "id": "kc/kimi-for-coding",
+      "family": "KC",
+      "atmorouter": {
+        "input_per_m": 0.026125,
+        "output_per_m": 0.11,
+        "blended_per_m": 0.047094,
+        "context_length": 1048576
+      }
+    },
+    {
+      "id": "mv/mistral-large-4",
+      "family": "MV",
+      "atmorouter": {
+        "input_per_m": 0.03325,
+        "output_per_m": 0.09975,
+        "blended_per_m": 0.049875,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "nebula/gemini-4-hydrogen",
+      "family": "Nebula",
+      "atmorouter": {
+        "input_per_m": 0.05,
+        "output_per_m": 0.05,
+        "blended_per_m": 0.05,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 98.3,
+      "openrouter": {
+        "id": "google/gemini-4-hydrogen",
+        "input_per_m": 1.5,
+        "output_per_m": 7.5,
+        "blended_per_m": 3.0
+      }
+    },
+    {
+      "id": "ds/deepseek-flash",
+      "family": "DS",
+      "atmorouter": {
+        "input_per_m": 0.0345,
+        "output_per_m": 0.138,
+        "blended_per_m": 0.060375,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "alicn/deepseek-v4.1-flash",
+      "family": "ALICN",
+      "atmorouter": {
+        "input_per_m": 0.0375,
+        "output_per_m": 0.15,
+        "blended_per_m": 0.065625,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 26.0,
+      "openrouter": {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "input_per_m": 0.0507,
+        "output_per_m": 0.2028,
+        "blended_per_m": 0.088725
+      }
+    },
+    {
+      "id": "alicn/qwen3.8-flash",
+      "family": "ALICN",
+      "atmorouter": {
+        "input_per_m": 0.043125,
+        "output_per_m": 0.135125,
+        "blended_per_m": 0.066125,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 71.2,
+      "openrouter": {
+        "id": "qwen/qwen3.8-flash",
+        "input_per_m": 0.15,
+        "output_per_m": 0.47,
+        "blended_per_m": 0.23
+      }
+    },
+    {
+      "id": "alicn/qwen3.8-omni-flash",
+      "family": "ALICN",
+      "atmorouter": {
+        "input_per_m": 0.043125,
+        "output_per_m": 0.135125,
+        "blended_per_m": 0.066125,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 71.2,
+      "openrouter": {
+        "id": "qwen/qwen3.8-omni-flash",
+        "input_per_m": 0.15,
+        "output_per_m": 0.47,
+        "blended_per_m": 0.23
+      }
+    },
+    {
+      "id": "cx/gpt-6.1-terra",
+      "family": "Codex",
+      "atmorouter": {
+        "input_per_m": 0.0375,
+        "output_per_m": 0.1875,
+        "blended_per_m": 0.075,
+        "context_length": 628000
+      },
+      "vs_openrouter_pct": 96.2,
+      "openrouter": {
+        "id": "openai/gpt-6.1-terra",
+        "input_per_m": 1.0,
+        "output_per_m": 5.0,
+        "blended_per_m": 2.0
+      }
+    },
+    {
+      "id": "alicn/deepseek-v4.1-flash-1017",
+      "family": "ALICN",
+      "atmorouter": {
+        "input_per_m": 0.0435,
+        "output_per_m": 0.174,
+        "blended_per_m": 0.076125,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 71.0,
+      "openrouter": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "input_per_m": 0.15,
+        "output_per_m": 0.6,
+        "blended_per_m": 0.2625
+      }
+    },
+    {
+      "id": "kiro/deepseek-3.2",
+      "family": "KIRO",
+      "atmorouter": {
+        "input_per_m": 0.07,
+        "output_per_m": 0.105,
+        "blended_per_m": 0.07875,
+        "context_length": 164000
+      }
+    },
+    {
+      "id": "mmcn/MiniMax-M2.5",
+      "family": "MMCN",
+      "atmorouter": {
+        "input_per_m": 0.045,
+        "output_per_m": 0.18,
+        "blended_per_m": 0.07875,
+        "context_length": 204800
+      }
+    },
+    {
+      "id": "mmcn/MiniMax-M2.7",
+      "family": "MMCN",
+      "atmorouter": {
+        "input_per_m": 0.045,
+        "output_per_m": 0.18,
+        "blended_per_m": 0.07875,
+        "context_length": 204800
+      }
+    },
+    {
+      "id": "mmcn/MiniMax-M3",
+      "family": "MMCN",
+      "atmorouter": {
+        "input_per_m": 0.045,
+        "output_per_m": 0.18,
+        "blended_per_m": 0.07875,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "cb/kimi-k2.5",
+      "family": "CodeBuddy",
+      "atmorouter": {
+        "input_per_m": 0.0405,
+        "output_per_m": 0.2025,
+        "blended_per_m": 0.081,
+        "context_length": 164000
+      },
+      "vs_openrouter_pct": 93.2,
+      "openrouter": {
+        "id": "moonshotai/kimi-k2.5",
+        "input_per_m": 0.6,
+        "output_per_m": 3.0,
+        "blended_per_m": 1.2
+      }
+    },
+    {
+      "id": "alicn/deepseek-v4-flash-0731",
+      "family": "ALICN",
+      "atmorouter": {
+        "input_per_m": 0.055,
+        "output_per_m": 0.165,
+        "blended_per_m": 0.0825,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 24.5,
+      "openrouter": {
+        "id": "deepseek/deepseek-v4-flash-0731",
+        "input_per_m": 0.0456,
+        "output_per_m": 0.3,
+        "blended_per_m": 0.1092
+      }
+    },
+    {
+      "id": "cb/hy4-preview",
+      "family": "CodeBuddy",
+      "atmorouter": {
+        "input_per_m": 0.056295,
+        "output_per_m": 0.1688175,
+        "blended_per_m": 0.084426,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 93.2,
+      "openrouter": {
+        "id": "tencent/hy4-preview",
+        "input_per_m": 0.834,
+        "output_per_m": 2.501,
+        "blended_per_m": 1.25075
+      }
+    },
+    {
+      "id": "kc/kimi-for-coding-highspeed",
+      "family": "KC",
+      "atmorouter": {
+        "input_per_m": 0.05225,
+        "output_per_m": 0.22,
+        "blended_per_m": 0.094188,
+        "context_length": 262144
+      }
+    },
+    {
+      "id": "nebula/gpt-6.2-sol",
+      "family": "Nebula",
+      "atmorouter": {
+        "input_per_m": 0.06,
+        "output_per_m": 0.24,
+        "blended_per_m": 0.105,
+        "context_length": 628000
+      },
+      "vs_openrouter_pct": 97.4,
+      "openrouter": {
+        "id": "openai/gpt-6.2-sol",
+        "input_per_m": 2.0,
+        "output_per_m": 10.0,
+        "blended_per_m": 4.0
+      }
+    },
+    {
+      "id": "kiro/gpt-5.6-luna",
+      "family": "KIRO",
+      "atmorouter": {
+        "input_per_m": 0.05,
+        "output_per_m": 0.3,
+        "blended_per_m": 0.1125,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 75.0,
+      "openrouter": {
+        "id": "openai/gpt-5.6-luna",
+        "input_per_m": 0.2,
+        "output_per_m": 1.2,
+        "blended_per_m": 0.45
+      }
+    },
+    {
+      "id": "cb/kimi-k2.6",
+      "family": "CodeBuddy",
+      "atmorouter": {
+        "input_per_m": 0.064125,
+        "output_per_m": 0.27,
+        "blended_per_m": 0.115594,
+        "context_length": 262144
+      },
+      "vs_openrouter_pct": 91.4,
+      "openrouter": {
+        "id": "moonshotai/kimi-k2.6",
+        "input_per_m": 0.65,
+        "output_per_m": 3.41,
+        "blended_per_m": 1.34
+      }
+    },
+    {
+      "id": "cb/kimi-k2.7",
+      "family": "CodeBuddy",
+      "atmorouter": {
+        "input_per_m": 0.064125,
+        "output_per_m": 0.27,
+        "blended_per_m": 0.115594,
+        "context_length": 262144
+      }
+    },
+    {
+      "id": "cb/kimi-k2.8-preview",
+      "family": "CodeBuddy",
+      "atmorouter": {
+        "input_per_m": 0.064125,
+        "output_per_m": 0.27,
+        "blended_per_m": 0.115594,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "kiro/minimax-m2.1",
+      "family": "KIRO",
+      "atmorouter": {
+        "input_per_m": 0.075,
+        "output_per_m": 0.3,
+        "blended_per_m": 0.13125,
+        "context_length": 196000
+      }
+    },
+    {
+      "id": "kiro/minimax-m2.5",
+      "family": "KIRO",
+      "atmorouter": {
+        "input_per_m": 0.075,
+        "output_per_m": 0.3,
+        "blended_per_m": 0.13125,
+        "context_length": 196000
+      },
+      "vs_openrouter_pct": 75.0,
+      "openrouter": {
+        "id": "minimax/minimax-m2.5",
+        "input_per_m": 0.3,
+        "output_per_m": 1.2,
+        "blended_per_m": 0.525
+      }
+    },
+    {
+      "id": "cb/glm-5.2",
+      "family": "CodeBuddy",
+      "atmorouter": {
+        "input_per_m": 0.0945,
+        "output_per_m": 0.297,
+        "blended_per_m": 0.145125,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 86.4,
+      "openrouter": {
+        "id": "z-ai/glm-5.2",
+        "input_per_m": 0.62,
+        "output_per_m": 2.42,
+        "blended_per_m": 1.07
+      }
+    },
+    {
+      "id": "cb/glm-5.3",
+      "family": "CodeBuddy",
+      "atmorouter": {
+        "input_per_m": 0.0945,
+        "output_per_m": 0.297,
+        "blended_per_m": 0.145125,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 63.9,
+      "openrouter": {
+        "id": "z-ai/glm-5.3",
+        "input_per_m": 0.0699,
+        "output_per_m": 1.4,
+        "blended_per_m": 0.402425
+      }
+    },
+    {
+      "id": "oai/gpt-6-luna",
+      "family": "OAI",
+      "atmorouter": {
+        "input_per_m": 0.07475,
+        "output_per_m": 0.37375,
+        "blended_per_m": 0.1495,
+        "context_length": 1050000
+      },
+      "vs_openrouter_pct": 25.2,
+      "openrouter": {
+        "id": "openai/gpt-6-luna",
+        "input_per_m": 0.1,
+        "output_per_m": 0.5,
+        "blended_per_m": 0.2
+      }
+    },
+    {
+      "id": "grok/grok-4.6",
+      "family": "GROK",
+      "atmorouter": {
+        "input_per_m": 0.1,
+        "output_per_m": 0.3,
+        "blended_per_m": 0.15,
+        "context_length": 500000
+      },
+      "vs_openrouter_pct": 95.0,
+      "openrouter": {
+        "id": "x-ai/grok-4.6",
+        "input_per_m": 2.0,
+        "output_per_m": 6.0,
+        "blended_per_m": 3.0
+      }
+    },
+    {
+      "id": "kiro/qwen3-coder-next",
+      "family": "KIRO",
+      "atmorouter": {
+        "input_per_m": 0.075,
+        "output_per_m": 0.375,
+        "blended_per_m": 0.15,
+        "context_length": 256000
+      },
+      "vs_openrouter_pct": 48.3,
+      "openrouter": {
+        "id": "qwen/qwen3-coder-next",
+        "input_per_m": 0.12,
+        "output_per_m": 0.8,
+        "blended_per_m": 0.29
+      }
+    },
+    {
+      "id": "mmcn/MiniMax-M2.7-highspeed",
+      "family": "MMCN",
+      "atmorouter": {
+        "input_per_m": 0.09,
+        "output_per_m": 0.36,
+        "blended_per_m": 0.1575,
+        "context_length": 204800
+      }
+    },
+    {
+      "id": "ag/gemini-4-hydrogen",
+      "family": "Antigravity",
+      "atmorouter": {
+        "input_per_m": 0.08625,
+        "output_per_m": 0.43125,
+        "blended_per_m": 0.1725,
+        "context_length": 1048576
+      },
+      "vs_openrouter_pct": 94.2,
+      "openrouter": {
+        "id": "google/gemini-4-hydrogen",
+        "input_per_m": 1.5,
+        "output_per_m": 7.5,
+        "blended_per_m": 3.0
+      }
+    },
+    {
+      "id": "nebula/gpt-6-astra",
+      "family": "Nebula",
+      "atmorouter": {
+        "input_per_m": 0.2,
+        "output_per_m": 0.1,
+        "blended_per_m": 0.175,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 99.1,
+      "openrouter": {
+        "id": "openai/gpt-6-astra",
+        "input_per_m": 10.0,
+        "output_per_m": 50.0,
+        "blended_per_m": 20.0
+      }
+    },
+    {
+      "id": "nebula/claude-sonnet-5-5-route3",
+      "family": "Nebula",
+      "atmorouter": {
+        "input_per_m": 0.11,
+        "output_per_m": 0.45,
+        "blended_per_m": 0.195,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "orca/deepseek/deepseek-v4.1-flash-1017",
+      "family": "ORCA",
+      "atmorouter": {
+        "input_per_m": 0.1125,
+        "output_per_m": 0.45,
+        "blended_per_m": 0.196875,
+        "context_length": 1048576
+      },
+      "vs_openrouter_pct": 25.0,
+      "openrouter": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "input_per_m": 0.15,
+        "output_per_m": 0.6,
+        "blended_per_m": 0.2625
+      }
+    },
+    {
+      "id": "cx/gpt-6.1-sol",
+      "family": "Codex",
+      "atmorouter": {
+        "input_per_m": 0.1,
+        "output_per_m": 0.5,
+        "blended_per_m": 0.2,
+        "context_length": 628000
+      },
+      "vs_openrouter_pct": 95.0,
+      "openrouter": {
+        "id": "openai/gpt-6.1-sol",
+        "input_per_m": 2.0,
+        "output_per_m": 10.0,
+        "blended_per_m": 4.0
+      }
+    },
+    {
+      "id": "cx/gpt-6.2-sol",
+      "family": "Codex",
+      "atmorouter": {
+        "input_per_m": 0.1,
+        "output_per_m": 0.5,
+        "blended_per_m": 0.2,
+        "context_length": 628000
+      },
+      "vs_openrouter_pct": 95.0,
+      "openrouter": {
+        "id": "openai/gpt-6.2-sol",
+        "input_per_m": 2.0,
+        "output_per_m": 10.0,
+        "blended_per_m": 4.0
+      }
+    },
+    {
+      "id": "nebula/claude-sonnet-5-5-route2",
+      "family": "Nebula",
+      "atmorouter": {
+        "input_per_m": 0.2,
+        "output_per_m": 0.2,
+        "blended_per_m": 0.2,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "nebula/claude-sonnet-5-5-route4",
+      "family": "Nebula",
+      "atmorouter": {
+        "input_per_m": 0.1,
+        "output_per_m": 0.5,
+        "blended_per_m": 0.2,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "ds/deepseek-v4-pro",
+      "family": "DS",
+      "atmorouter": {
+        "input_per_m": 0.1518,
+        "output_per_m": 0.4554,
+        "blended_per_m": 0.2277,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 77.2,
+      "openrouter": {
+        "id": "deepseek/deepseek-v4-pro",
+        "input_per_m": 0.81641,
+        "output_per_m": 1.5381,
+        "blended_per_m": 0.996833
+      }
+    },
+    {
+      "id": "fw/glm-5p3",
+      "family": "FW",
+      "atmorouter": {
+        "input_per_m": 0.1505,
+        "output_per_m": 0.473,
+        "blended_per_m": 0.231125,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "alicn/deepseek-v4-pro-0813",
+      "family": "ALICN",
+      "atmorouter": {
+        "input_per_m": 0.165,
+        "output_per_m": 0.495,
+        "blended_per_m": 0.2475,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 81.3,
+      "openrouter": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "input_per_m": 0.0999,
+        "output_per_m": 5.0,
+        "blended_per_m": 1.324925
+      }
+    },
+    {
+      "id": "cc/claude-haiku-4-5",
+      "family": "Claude Code",
+      "atmorouter": {
+        "input_per_m": 0.125,
+        "output_per_m": 0.625,
+        "blended_per_m": 0.25,
+        "context_length": 200000
+      }
+    },
+    {
+      "id": "nebula/claude-fable-5-2",
+      "family": "Nebula",
+      "atmorouter": {
+        "input_per_m": 0.25,
+        "output_per_m": 0.25,
+        "blended_per_m": 0.25,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "cc/claude-sonnet-5-5",
+      "family": "Claude Code",
+      "atmorouter": {
+        "input_per_m": 0.135,
+        "output_per_m": 0.675,
+        "blended_per_m": 0.27,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "ag/claude-sonnet-4-6",
+      "family": "Antigravity",
+      "atmorouter": {
+        "input_per_m": 0.1425,
+        "output_per_m": 0.7125,
+        "blended_per_m": 0.285,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "cx/gpt-5.6-terra",
+      "family": "Codex",
+      "atmorouter": {
+        "input_per_m": 0.13,
+        "output_per_m": 0.78,
+        "blended_per_m": 0.2925,
+        "context_length": 400000
+      },
+      "vs_openrouter_pct": 93.5,
+      "openrouter": {
+        "id": "openai/gpt-5.6-terra",
+        "input_per_m": 2.0,
+        "output_per_m": 12.0,
+        "blended_per_m": 4.5
+      }
+    },
+    {
+      "id": "grok/grok-4.5",
+      "family": "GROK",
+      "atmorouter": {
+        "input_per_m": 0.195,
+        "output_per_m": 0.585,
+        "blended_per_m": 0.2925,
+        "context_length": 500000
+      },
+      "vs_openrouter_pct": 90.2,
+      "openrouter": {
+        "id": "x-ai/grok-4.5",
+        "input_per_m": 2.0,
+        "output_per_m": 6.0,
+        "blended_per_m": 3.0
+      }
+    },
+    {
+      "id": "cb/gpt-5.3-codex",
+      "family": "CodeBuddy",
+      "atmorouter": {
+        "input_per_m": 0.118125,
+        "output_per_m": 0.945,
+        "blended_per_m": 0.324844,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 93.2,
+      "openrouter": {
+        "id": "openai/gpt-5.3-codex",
+        "input_per_m": 1.75,
+        "output_per_m": 14.0,
+        "blended_per_m": 4.8125
+      }
+    },
+    {
+      "id": "fw/deepseek-v4p1-flash-1017",
+      "family": "FW",
+      "atmorouter": {
+        "input_per_m": 0.1875,
+        "output_per_m": 0.75,
+        "blended_per_m": 0.328125,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "oai/gpt-5.6-luna",
+      "family": "OAI",
+      "atmorouter": {
+        "input_per_m": 0.1495,
+        "output_per_m": 0.897,
+        "blended_per_m": 0.336375,
+        "context_length": 1050000
+      },
+      "vs_openrouter_pct": 25.2,
+      "openrouter": {
+        "id": "openai/gpt-5.6-luna",
+        "input_per_m": 0.2,
+        "output_per_m": 1.2,
+        "blended_per_m": 0.45
+      }
+    },
+    {
+      "id": "grok/grok-4.7",
+      "family": "GROK",
+      "atmorouter": {
+        "input_per_m": 0.24,
+        "output_per_m": 0.72,
+        "blended_per_m": 0.36,
+        "context_length": 500000
+      },
+      "vs_openrouter_pct": 88.0,
+      "openrouter": {
+        "id": "x-ai/grok-4.7",
+        "input_per_m": 2.0,
+        "output_per_m": 6.0,
+        "blended_per_m": 3.0
+      }
+    },
+    {
+      "id": "cb/kimi-k3",
+      "family": "CodeBuddy",
+      "atmorouter": {
+        "input_per_m": 0.1875,
+        "output_per_m": 0.9375,
+        "blended_per_m": 0.375,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 91.0,
+      "openrouter": {
+        "id": "moonshotai/kimi-k3",
+        "input_per_m": 0.192,
+        "output_per_m": 16.0,
+        "blended_per_m": 4.144
+      }
+    },
+    {
+      "id": "kiro/glm-5",
+      "family": "KIRO",
+      "atmorouter": {
+        "input_per_m": 0.25,
+        "output_per_m": 0.8,
+        "blended_per_m": 0.3875,
+        "context_length": 200000
+      },
+      "vs_openrouter_pct": 75.0,
+      "openrouter": {
+        "id": "z-ai/glm-5",
+        "input_per_m": 1.0,
+        "output_per_m": 3.2,
+        "blended_per_m": 1.55
+      }
+    },
+    {
+      "id": "fw/kimi-k3",
+      "family": "FW",
+      "atmorouter": {
+        "input_per_m": 0.195,
+        "output_per_m": 0.975,
+        "blended_per_m": 0.39,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 90.6,
+      "openrouter": {
+        "id": "moonshotai/kimi-k3",
+        "input_per_m": 0.192,
+        "output_per_m": 16.0,
+        "blended_per_m": 4.144
+      }
+    },
+    {
+      "id": "nebula/claude-opus-5-5-route2",
+      "family": "Nebula",
+      "atmorouter": {
+        "input_per_m": 0.248,
+        "output_per_m": 0.85,
+        "blended_per_m": 0.3985,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "ag/claude-opus-4-6-thinking",
+      "family": "Antigravity",
+      "atmorouter": {
+        "input_per_m": 0.2375,
+        "output_per_m": 1.1875,
+        "blended_per_m": 0.475,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "az/gpt-6.2-sol",
+      "family": "AZ",
+      "atmorouter": {
+        "input_per_m": 0.24,
+        "output_per_m": 1.2,
+        "blended_per_m": 0.48,
+        "context_length": 1050000
+      },
+      "vs_openrouter_pct": 88.0,
+      "openrouter": {
+        "id": "openai/gpt-6.2-sol",
+        "input_per_m": 2.0,
+        "output_per_m": 10.0,
+        "blended_per_m": 4.0
+      }
+    },
+    {
+      "id": "cc/claude-sonnet-5",
+      "family": "Claude Code",
+      "atmorouter": {
+        "input_per_m": 0.25,
+        "output_per_m": 1.25,
+        "blended_per_m": 0.5,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 87.5,
+      "openrouter": {
+        "id": "anthropic/claude-sonnet-5",
+        "input_per_m": 2.0,
+        "output_per_m": 10.0,
+        "blended_per_m": 4.0
+      }
+    },
+    {
+      "id": "kiro/claude-haiku-4.5",
+      "family": "KIRO",
+      "atmorouter": {
+        "input_per_m": 0.25,
+        "output_per_m": 1.25,
+        "blended_per_m": 0.5,
+        "context_length": 200000
+      },
+      "vs_openrouter_pct": 75.0,
+      "openrouter": {
+        "id": "anthropic/claude-haiku-4.5",
+        "input_per_m": 1.0,
+        "output_per_m": 5.0,
+        "blended_per_m": 2.0
+      }
+    },
+    {
+      "id": "alicn/kimi-k2.6",
+      "family": "ALICN",
+      "atmorouter": {
+        "input_per_m": 0.277875,
+        "output_per_m": 1.17,
+        "blended_per_m": 0.500906,
+        "context_length": 262144
+      },
+      "vs_openrouter_pct": 62.6,
+      "openrouter": {
+        "id": "moonshotai/kimi-k2.6",
+        "input_per_m": 0.65,
+        "output_per_m": 3.41,
+        "blended_per_m": 1.34
+      }
+    },
+    {
+      "id": "alicn/kimi-k2.7-code",
+      "family": "ALICN",
+      "atmorouter": {
+        "input_per_m": 0.285,
+        "output_per_m": 1.2,
+        "blended_per_m": 0.51375,
+        "context_length": 262144
+      },
+      "vs_openrouter_pct": 57.2,
+      "openrouter": {
+        "id": "moonshotai/kimi-k2.7-code",
+        "input_per_m": 0.6,
+        "output_per_m": 3.0,
+        "blended_per_m": 1.2
+      }
+    },
+    {
+      "id": "cc/claude-opus-5-5",
+      "family": "Claude Code",
+      "atmorouter": {
+        "input_per_m": 0.26,
+        "output_per_m": 1.3,
+        "blended_per_m": 0.52,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "grok/grok-4.7-build-fast",
+      "family": "GROK",
+      "atmorouter": {
+        "input_per_m": 0.4,
+        "output_per_m": 1.2,
+        "blended_per_m": 0.6,
+        "context_length": 500000
+      }
+    },
+    {
+      "id": "alicn/glm-5.3",
+      "family": "ALICN",
+      "atmorouter": {
+        "input_per_m": 0.4025,
+        "output_per_m": 1.265,
+        "blended_per_m": 0.618125,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": -53.6,
+      "openrouter": {
+        "id": "z-ai/glm-5.3",
+        "input_per_m": 0.0699,
+        "output_per_m": 1.4,
+        "blended_per_m": 0.402425
+      }
+    },
+    {
+      "id": "alicn/glm-5.2",
+      "family": "ALICN",
+      "atmorouter": {
+        "input_per_m": 0.42,
+        "output_per_m": 1.32,
+        "blended_per_m": 0.645,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 39.7,
+      "openrouter": {
+        "id": "z-ai/glm-5.2",
+        "input_per_m": 0.62,
+        "output_per_m": 2.42,
+        "blended_per_m": 1.07
+      }
+    },
+    {
+      "id": "ag/claude-sonnet-5-5",
+      "family": "Antigravity",
+      "atmorouter": {
+        "input_per_m": 0.375,
+        "output_per_m": 1.875,
+        "blended_per_m": 0.75,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "cc/claude-sonnet-4-6",
+      "family": "Claude Code",
+      "atmorouter": {
+        "input_per_m": 0.375,
+        "output_per_m": 1.875,
+        "blended_per_m": 0.75,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "cx/gpt-6-sol",
+      "family": "Codex",
+      "atmorouter": {
+        "input_per_m": 0.38,
+        "output_per_m": 1.9,
+        "blended_per_m": 0.76,
+        "context_length": 400000
+      },
+      "vs_openrouter_pct": 81.0,
+      "openrouter": {
+        "id": "openai/gpt-6-sol",
+        "input_per_m": 2.0,
+        "output_per_m": 10.0,
+        "blended_per_m": 4.0
+      }
+    },
+    {
+      "id": "az/gpt-5.4-mini",
+      "family": "AZ",
+      "atmorouter": {
+        "input_per_m": 0.3675,
+        "output_per_m": 2.205,
+        "blended_per_m": 0.826875,
+        "context_length": 400000
+      },
+      "vs_openrouter_pct": 51.0,
+      "openrouter": {
+        "id": "openai/gpt-5.4-mini",
+        "input_per_m": 0.75,
+        "output_per_m": 4.5,
+        "blended_per_m": 1.6875
+      }
+    },
+    {
+      "id": "alicn/qwen3.8-max-0902",
+      "family": "ALICN",
+      "atmorouter": {
+        "input_per_m": 0.575,
+        "output_per_m": 1.725,
+        "blended_per_m": 0.8625,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 71.2,
+      "openrouter": {
+        "id": "qwen/qwen3.8-max-0902",
+        "input_per_m": 2.0,
+        "output_per_m": 6.0,
+        "blended_per_m": 3.0
+      }
+    },
+    {
+      "id": "alicn/qwen3.8-max",
+      "family": "ALICN",
+      "atmorouter": {
+        "input_per_m": 0.6,
+        "output_per_m": 1.8,
+        "blended_per_m": 0.9,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "nebula/claude-sonnet-4-6",
+      "family": "Nebula",
+      "atmorouter": {
+        "input_per_m": 0.45,
+        "output_per_m": 2.25,
+        "blended_per_m": 0.9,
+        "context_length": 200000
+      }
+    },
+    {
+      "id": "nebula/claude-sonnet-5-5",
+      "family": "Nebula",
+      "atmorouter": {
+        "input_per_m": 0.45,
+        "output_per_m": 2.25,
+        "blended_per_m": 0.9,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "kiro/claude-sonnet-5",
+      "family": "KIRO",
+      "atmorouter": {
+        "input_per_m": 0.5,
+        "output_per_m": 2.5,
+        "blended_per_m": 1.0,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 75.0,
+      "openrouter": {
+        "id": "anthropic/claude-sonnet-5",
+        "input_per_m": 2.0,
+        "output_per_m": 10.0,
+        "blended_per_m": 4.0
+      }
+    },
+    {
+      "id": "kiro/claude-sonnet-5.5",
+      "family": "KIRO",
+      "atmorouter": {
+        "input_per_m": 0.5,
+        "output_per_m": 2.5,
+        "blended_per_m": 1.0,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 75.0,
+      "openrouter": {
+        "id": "anthropic/claude-sonnet-5.5",
+        "input_per_m": 2.0,
+        "output_per_m": 10.0,
+        "blended_per_m": 4.0
+      }
+    },
+    {
+      "id": "ali/glm-5.2",
+      "family": "Alibaba Cloud",
+      "atmorouter": {
+        "input_per_m": 0.6965,
+        "output_per_m": 2.189,
+        "blended_per_m": 1.069625,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 0.0,
+      "openrouter": {
+        "id": "z-ai/glm-5.2",
+        "input_per_m": 0.62,
+        "output_per_m": 2.42,
+        "blended_per_m": 1.07
+      }
+    },
+    {
+      "id": "kiro/gpt-5.6-terra",
+      "family": "KIRO",
+      "atmorouter": {
+        "input_per_m": 0.5,
+        "output_per_m": 3.0,
+        "blended_per_m": 1.125,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 75.0,
+      "openrouter": {
+        "id": "openai/gpt-5.6-terra",
+        "input_per_m": 2.0,
+        "output_per_m": 12.0,
+        "blended_per_m": 4.5
+      }
+    },
+    {
+      "id": "alicn/kimi-k3.1-pro",
+      "family": "ALICN",
+      "atmorouter": {
+        "input_per_m": 0.575,
+        "output_per_m": 2.875,
+        "blended_per_m": 1.15,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 49.6,
+      "openrouter": {
+        "id": "moonshotai/kimi-k3.1-pro",
+        "input_per_m": 0.2403,
+        "output_per_m": 8.4023,
+        "blended_per_m": 2.2808
+      }
+    },
+    {
+      "id": "fw/kimi-k3p1-pro",
+      "family": "FW",
+      "atmorouter": {
+        "input_per_m": 0.595,
+        "output_per_m": 2.975,
+        "blended_per_m": 1.19,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "orca/z-ai/glm-5.3",
+      "family": "ORCA",
+      "atmorouter": {
+        "input_per_m": 0.7875,
+        "output_per_m": 2.475,
+        "blended_per_m": 1.209375,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": -200.5,
+      "openrouter": {
+        "id": "z-ai/glm-5.3",
+        "input_per_m": 0.0699,
+        "output_per_m": 1.4,
+        "blended_per_m": 0.402425
+      }
+    },
+    {
+      "id": "cc/claude-opus-4-5",
+      "family": "Claude Code",
+      "atmorouter": {
+        "input_per_m": 0.625,
+        "output_per_m": 3.125,
+        "blended_per_m": 1.25,
+        "context_length": 200000
+      }
+    },
+    {
+      "id": "cc/claude-opus-4-6",
+      "family": "Claude Code",
+      "atmorouter": {
+        "input_per_m": 0.625,
+        "output_per_m": 3.125,
+        "blended_per_m": 1.25,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "cc/claude-opus-4-7",
+      "family": "Claude Code",
+      "atmorouter": {
+        "input_per_m": 0.625,
+        "output_per_m": 3.125,
+        "blended_per_m": 1.25,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "cc/claude-opus-4-8",
+      "family": "Claude Code",
+      "atmorouter": {
+        "input_per_m": 0.625,
+        "output_per_m": 3.125,
+        "blended_per_m": 1.25,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "cc/claude-opus-5",
+      "family": "Claude Code",
+      "atmorouter": {
+        "input_per_m": 0.625,
+        "output_per_m": 3.125,
+        "blended_per_m": 1.25,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 87.5,
+      "openrouter": {
+        "id": "anthropic/claude-opus-5",
+        "input_per_m": 5.0,
+        "output_per_m": 25.0,
+        "blended_per_m": 10.0
+      }
+    },
+    {
+      "id": "oai/gpt-5.4-mini",
+      "family": "OAI",
+      "atmorouter": {
+        "input_per_m": 0.560625,
+        "output_per_m": 3.36375,
+        "blended_per_m": 1.261406,
+        "context_length": 400000
+      },
+      "vs_openrouter_pct": 25.2,
+      "openrouter": {
+        "id": "openai/gpt-5.4-mini",
+        "input_per_m": 0.75,
+        "output_per_m": 4.5,
+        "blended_per_m": 1.6875
+      }
+    },
+    {
+      "id": "orca/kimi/kimi-k2.7-code",
+      "family": "ORCA",
+      "atmorouter": {
+        "input_per_m": 0.7125,
+        "output_per_m": 3.0,
+        "blended_per_m": 1.284375,
+        "context_length": 262144
+      },
+      "vs_openrouter_pct": -7.0,
+      "openrouter": {
+        "id": "moonshotai/kimi-k2.7-code",
+        "input_per_m": 0.6,
+        "output_per_m": 3.0,
+        "blended_per_m": 1.2
+      }
+    },
+    {
+      "id": "ali/qwen3.8-2.4t-a95b",
+      "family": "Alibaba Cloud",
+      "atmorouter": {
+        "input_per_m": 0.995,
+        "output_per_m": 2.985,
+        "blended_per_m": 1.4925,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 50.3,
+      "openrouter": {
+        "id": "qwen/qwen3.8-2.4t-a95b",
+        "input_per_m": 2.0,
+        "output_per_m": 6.0,
+        "blended_per_m": 3.0
+      }
+    },
+    {
+      "id": "oai/gpt-6.1-terra",
+      "family": "OAI",
+      "atmorouter": {
+        "input_per_m": 0.7475,
+        "output_per_m": 3.7375,
+        "blended_per_m": 1.495,
+        "context_length": 1050000
+      },
+      "vs_openrouter_pct": 25.2,
+      "openrouter": {
+        "id": "openai/gpt-6.1-terra",
+        "input_per_m": 1.0,
+        "output_per_m": 5.0,
+        "blended_per_m": 2.0
+      }
+    },
+    {
+      "id": "kiro/claude-sonnet-4.6",
+      "family": "KIRO",
+      "atmorouter": {
+        "input_per_m": 0.75,
+        "output_per_m": 3.75,
+        "blended_per_m": 1.5,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 75.0,
+      "openrouter": {
+        "id": "anthropic/claude-sonnet-4.6",
+        "input_per_m": 3.0,
+        "output_per_m": 15.0,
+        "blended_per_m": 6.0
+      }
+    },
+    {
+      "id": "kiro/kimi-k3",
+      "family": "KIRO",
+      "atmorouter": {
+        "input_per_m": 0.75,
+        "output_per_m": 3.75,
+        "blended_per_m": 1.5,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 63.8,
+      "openrouter": {
+        "id": "moonshotai/kimi-k3",
+        "input_per_m": 0.192,
+        "output_per_m": 16.0,
+        "blended_per_m": 4.144
+      }
+    },
+    {
+      "id": "nebula/claude-opus-4-8",
+      "family": "Nebula",
+      "atmorouter": {
+        "input_per_m": 0.75,
+        "output_per_m": 3.75,
+        "blended_per_m": 1.5,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "nebula/claude-opus-5-5",
+      "family": "Nebula",
+      "atmorouter": {
+        "input_per_m": 0.75,
+        "output_per_m": 3.75,
+        "blended_per_m": 1.5,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "cx/gpt-5.6-sol",
+      "family": "Codex",
+      "atmorouter": {
+        "input_per_m": 0.7,
+        "output_per_m": 4.2,
+        "blended_per_m": 1.575,
+        "context_length": 400000
+      },
+      "vs_openrouter_pct": 80.3,
+      "openrouter": {
+        "id": "openai/gpt-5.6-sol",
+        "input_per_m": 4.0,
+        "output_per_m": 20.0,
+        "blended_per_m": 8.0
+      }
+    },
+    {
+      "id": "orca/z-ai/glm-5.2",
+      "family": "ORCA",
+      "atmorouter": {
+        "input_per_m": 1.05,
+        "output_per_m": 3.3,
+        "blended_per_m": 1.6125,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": -50.7,
+      "openrouter": {
+        "id": "z-ai/glm-5.2",
+        "input_per_m": 0.62,
+        "output_per_m": 2.42,
+        "blended_per_m": 1.07
+      }
+    },
+    {
+      "id": "alicn/kimi-k3",
+      "family": "ALICN",
+      "atmorouter": {
+        "input_per_m": 0.8625,
+        "output_per_m": 4.3125,
+        "blended_per_m": 1.725,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 58.4,
+      "openrouter": {
+        "id": "moonshotai/kimi-k3",
+        "input_per_m": 0.192,
+        "output_per_m": 16.0,
+        "blended_per_m": 4.144
+      }
+    },
+    {
+      "id": "fw/qwen3p8-max",
+      "family": "FW",
+      "atmorouter": {
+        "input_per_m": 1.25,
+        "output_per_m": 3.75,
+        "blended_per_m": 1.875,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "az/gpt-6.2-astra",
+      "family": "AZ",
+      "atmorouter": {
+        "input_per_m": 0.96,
+        "output_per_m": 4.8,
+        "blended_per_m": 1.92,
+        "context_length": 1050000
+      },
+      "vs_openrouter_pct": 88.0,
+      "openrouter": {
+        "id": "openai/gpt-6.2-astra",
+        "input_per_m": 8.0,
+        "output_per_m": 40.0,
+        "blended_per_m": 16.0
+      }
+    },
+    {
+      "id": "cx/gpt-6.2-astra",
+      "family": "Codex",
+      "atmorouter": {
+        "input_per_m": 0.98,
+        "output_per_m": 4.9,
+        "blended_per_m": 1.96,
+        "context_length": 400000
+      },
+      "vs_openrouter_pct": 87.8,
+      "openrouter": {
+        "id": "openai/gpt-6.2-astra",
+        "input_per_m": 8.0,
+        "output_per_m": 40.0,
+        "blended_per_m": 16.0
+      }
+    },
+    {
+      "id": "alicn/kimi/kimi-k3.1-pro",
+      "family": "ALICN",
+      "atmorouter": {
+        "input_per_m": 1.0,
+        "output_per_m": 5.0,
+        "blended_per_m": 2.0,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 12.3,
+      "openrouter": {
+        "id": "moonshotai/kimi-k3.1-pro",
+        "input_per_m": 0.2403,
+        "output_per_m": 8.4023,
+        "blended_per_m": 2.2808
+      }
+    },
+    {
+      "id": "cx/gpt-6-astra",
+      "family": "Codex",
+      "atmorouter": {
+        "input_per_m": 1.0,
+        "output_per_m": 5.0,
+        "blended_per_m": 2.0,
+        "context_length": 400000
+      },
+      "vs_openrouter_pct": 90.0,
+      "openrouter": {
+        "id": "openai/gpt-6-astra",
+        "input_per_m": 10.0,
+        "output_per_m": 50.0,
+        "blended_per_m": 20.0
+      }
+    },
+    {
+      "id": "kiro/claude-opus-5.5",
+      "family": "KIRO",
+      "atmorouter": {
+        "input_per_m": 1.0,
+        "output_per_m": 5.0,
+        "blended_per_m": 2.0,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 75.0,
+      "openrouter": {
+        "id": "anthropic/claude-opus-5.5",
+        "input_per_m": 4.0,
+        "output_per_m": 20.0,
+        "blended_per_m": 8.0
+      }
+    },
+    {
+      "id": "kiro/claude-opus-4.5",
+      "family": "KIRO",
+      "atmorouter": {
+        "input_per_m": 1.25,
+        "output_per_m": 6.25,
+        "blended_per_m": 2.5,
+        "context_length": 200000
+      },
+      "vs_openrouter_pct": 75.0,
+      "openrouter": {
+        "id": "anthropic/claude-opus-4.5",
+        "input_per_m": 5.0,
+        "output_per_m": 25.0,
+        "blended_per_m": 10.0
+      }
+    },
+    {
+      "id": "kiro/claude-opus-4.6",
+      "family": "KIRO",
+      "atmorouter": {
+        "input_per_m": 1.25,
+        "output_per_m": 6.25,
+        "blended_per_m": 2.5,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 75.0,
+      "openrouter": {
+        "id": "anthropic/claude-opus-4.6",
+        "input_per_m": 5.0,
+        "output_per_m": 25.0,
+        "blended_per_m": 10.0
+      }
+    },
+    {
+      "id": "kiro/claude-opus-4.7",
+      "family": "KIRO",
+      "atmorouter": {
+        "input_per_m": 1.25,
+        "output_per_m": 6.25,
+        "blended_per_m": 2.5,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 75.0,
+      "openrouter": {
+        "id": "anthropic/claude-opus-4.7",
+        "input_per_m": 5.0,
+        "output_per_m": 25.0,
+        "blended_per_m": 10.0
+      }
+    },
+    {
+      "id": "kiro/claude-opus-4.8",
+      "family": "KIRO",
+      "atmorouter": {
+        "input_per_m": 1.25,
+        "output_per_m": 6.25,
+        "blended_per_m": 2.5,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 75.0,
+      "openrouter": {
+        "id": "anthropic/claude-opus-4.8",
+        "input_per_m": 5.0,
+        "output_per_m": 25.0,
+        "blended_per_m": 10.0
+      }
+    },
+    {
+      "id": "kiro/claude-opus-5",
+      "family": "KIRO",
+      "atmorouter": {
+        "input_per_m": 1.25,
+        "output_per_m": 6.25,
+        "blended_per_m": 2.5,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 75.0,
+      "openrouter": {
+        "id": "anthropic/claude-opus-5",
+        "input_per_m": 5.0,
+        "output_per_m": 25.0,
+        "blended_per_m": 10.0
+      }
+    },
+    {
+      "id": "cc/claude-fable-5-2",
+      "family": "Claude Code",
+      "atmorouter": {
+        "input_per_m": 1.38,
+        "output_per_m": 6.9,
+        "blended_per_m": 2.76,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "ag/claude-opus-5-5",
+      "family": "Antigravity",
+      "atmorouter": {
+        "input_per_m": 1.4,
+        "output_per_m": 7.0,
+        "blended_per_m": 2.8,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "kiro/gpt-5.6-sol",
+      "family": "KIRO",
+      "atmorouter": {
+        "input_per_m": 1.25,
+        "output_per_m": 7.5,
+        "blended_per_m": 2.8125,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 64.8,
+      "openrouter": {
+        "id": "openai/gpt-5.6-sol",
+        "input_per_m": 4.0,
+        "output_per_m": 20.0,
+        "blended_per_m": 8.0
+      }
+    },
+    {
+      "id": "oai/gpt-6-sol",
+      "family": "OAI",
+      "atmorouter": {
+        "input_per_m": 1.495,
+        "output_per_m": 7.475,
+        "blended_per_m": 2.99,
+        "context_length": 1050000
+      },
+      "vs_openrouter_pct": 25.2,
+      "openrouter": {
+        "id": "openai/gpt-6-sol",
+        "input_per_m": 2.0,
+        "output_per_m": 10.0,
+        "blended_per_m": 4.0
+      }
+    },
+    {
+      "id": "oai/gpt-6.1-sol",
+      "family": "OAI",
+      "atmorouter": {
+        "input_per_m": 1.495,
+        "output_per_m": 7.475,
+        "blended_per_m": 2.99,
+        "context_length": 1050000
+      },
+      "vs_openrouter_pct": 25.2,
+      "openrouter": {
+        "id": "openai/gpt-6.1-sol",
+        "input_per_m": 2.0,
+        "output_per_m": 10.0,
+        "blended_per_m": 4.0
+      }
+    },
+    {
+      "id": "oai/gpt-6.2-sol",
+      "family": "OAI",
+      "atmorouter": {
+        "input_per_m": 1.495,
+        "output_per_m": 7.475,
+        "blended_per_m": 2.99,
+        "context_length": 1050000
+      },
+      "vs_openrouter_pct": 25.2,
+      "openrouter": {
+        "id": "openai/gpt-6.2-sol",
+        "input_per_m": 2.0,
+        "output_per_m": 10.0,
+        "blended_per_m": 4.0
+      }
+    },
+    {
+      "id": "nebula/claude-fable-5-1",
+      "family": "Nebula",
+      "atmorouter": {
+        "input_per_m": 1.5,
+        "output_per_m": 7.5,
+        "blended_per_m": 3.0,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "oai/gpt-5.6-terra",
+      "family": "OAI",
+      "atmorouter": {
+        "input_per_m": 1.495,
+        "output_per_m": 8.97,
+        "blended_per_m": 3.36375,
+        "context_length": 1050000
+      },
+      "vs_openrouter_pct": 25.2,
+      "openrouter": {
+        "id": "openai/gpt-5.6-terra",
+        "input_per_m": 2.0,
+        "output_per_m": 12.0,
+        "blended_per_m": 4.5
+      }
+    },
+    {
+      "id": "ag/gemini-4-carbon",
+      "family": "Antigravity",
+      "atmorouter": {
+        "input_per_m": 2.0,
+        "output_per_m": 10.0,
+        "blended_per_m": 4.0,
+        "context_length": 1048576
+      },
+      "vs_openrouter_pct": 0.0,
+      "openrouter": {
+        "id": "google/gemini-4-carbon",
+        "input_per_m": 2.0,
+        "output_per_m": 10.0,
+        "blended_per_m": 4.0
+      }
+    },
+    {
+      "id": "cc/claude-fable-5",
+      "family": "Claude Code",
+      "atmorouter": {
+        "input_per_m": 2.05,
+        "output_per_m": 10.25,
+        "blended_per_m": 4.1,
+        "context_length": 1000000
+      },
+      "vs_openrouter_pct": 79.5,
+      "openrouter": {
+        "id": "anthropic/claude-fable-5",
+        "input_per_m": 10.0,
+        "output_per_m": 50.0,
+        "blended_per_m": 20.0
+      }
+    },
+    {
+      "id": "cc/claude-fable-5-1",
+      "family": "Claude Code",
+      "atmorouter": {
+        "input_per_m": 2.05,
+        "output_per_m": 10.25,
+        "blended_per_m": 4.1,
+        "context_length": 1000000
+      }
+    },
+    {
+      "id": "oai/gpt-5.4",
+      "family": "OAI",
+      "atmorouter": {
+        "input_per_m": 1.86875,
+        "output_per_m": 11.2125,
+        "blended_per_m": 4.204688,
+        "context_length": 1050000
+      },
+      "vs_openrouter_pct": 25.2,
+      "openrouter": {
+        "id": "openai/gpt-5.4",
+        "input_per_m": 2.5,
+        "output_per_m": 15.0,
+        "blended_per_m": 5.625
+      }
+    },
+    {
+      "id": "orca/google/gemini-3.1-pro-preview",
+      "family": "ORCA",
+      "atmorouter": {
+        "input_per_m": 2.0,
+        "output_per_m": 12.0,
+        "blended_per_m": 4.5,
+        "context_length": 1048576
+      },
+      "vs_openrouter_pct": 0.0,
+      "openrouter": {
+        "id": "google/gemini-3.1-pro-preview",
+        "input_per_m": 2.0,
+        "output_per_m": 12.0,
+        "blended_per_m": 4.5
+      }
+    },
+    {
+      "id": "oai/gpt-5.6-sol",
+      "family": "OAI",
+      "atmorouter": {
+        "input_per_m": 2.99,
+        "output_per_m": 14.95,
+        "blended_per_m": 5.98,
+        "context_length": 1050000
+      },
+      "vs_openrouter_pct": 25.2,
+      "openrouter": {
+        "id": "openai/gpt-5.6-sol",
+        "input_per_m": 4.0,
+        "output_per_m": 20.0,
+        "blended_per_m": 8.0
+      }
+    },
+    {
+      "id": "ag/gemini-4-neon",
+      "family": "Antigravity",
+      "atmorouter": {
+        "input_per_m": 3.0,
+        "output_per_m": 15.0,
+        "blended_per_m": 6.0,
+        "context_length": 1048576
+      },
+      "vs_openrouter_pct": 0.0,
+      "openrouter": {
+        "id": "google/gemini-4-neon",
+        "input_per_m": 3.0,
+        "output_per_m": 15.0,
+        "blended_per_m": 6.0
+      }
+    },
+    {
+      "id": "oai/gpt-5.5",
+      "family": "OAI",
+      "atmorouter": {
+        "input_per_m": 3.7375,
+        "output_per_m": 22.425,
+        "blended_per_m": 8.409375,
+        "context_length": 1050000
+      },
+      "vs_openrouter_pct": 25.2,
+      "openrouter": {
+        "id": "openai/gpt-5.5",
+        "input_per_m": 5.0,
+        "output_per_m": 30.0,
+        "blended_per_m": 11.25
+      }
+    },
+    {
+      "id": "oai/gpt-6.2-astra",
+      "family": "OAI",
+      "atmorouter": {
+        "input_per_m": 5.98,
+        "output_per_m": 29.9,
+        "blended_per_m": 11.96,
+        "context_length": 1050000
+      },
+      "vs_openrouter_pct": 25.2,
+      "openrouter": {
+        "id": "openai/gpt-6.2-astra",
+        "input_per_m": 8.0,
+        "output_per_m": 40.0,
+        "blended_per_m": 16.0
+      }
+    },
+    {
+      "id": "oai/gpt-6-astra",
+      "family": "OAI",
+      "atmorouter": {
+        "input_per_m": 7.475,
+        "output_per_m": 37.375,
+        "blended_per_m": 14.95,
+        "context_length": 1050000
+      },
+      "vs_openrouter_pct": 25.3,
+      "openrouter": {
+        "id": "openai/gpt-6-astra",
+        "input_per_m": 10.0,
+        "output_per_m": 50.0,
+        "blended_per_m": 20.0
+      }
+    }
+  ]
+}
