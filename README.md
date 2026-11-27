@@ -102,3 +102,7 @@ Do not publish packages from a local machine as part of everyday development. np
 ## License
 
 [MIT](LICENSE)
+
+## Publishing
+
+See [PUBLISHING.md](PUBLISHING.md) for npm, VS Marketplace, Open VSX, n8n, and Dify release steps.

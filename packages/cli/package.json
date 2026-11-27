@@ -7,7 +7,10 @@
   "bin": {
     "atmorouter": "./dist/cli.js"
   },
-  "files": ["dist", "README.md"],
+  "files": [
+    "dist",
+    "README.md"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
@@ -23,7 +26,11 @@
     "directory": "packages/cli"
   },
   "homepage": "https://github.com/BeckleyTenriajeng/atmorouter-ecosystem/tree/main/packages/cli",
-  "keywords": ["atmorouter", "cli", "llm"],
+  "keywords": [
+    "atmorouter",
+    "cli",
+    "llm"
+  ],
   "dependencies": {
     "@atmorouter/sdk": "workspace:*"
   },
@@ -31,5 +38,8 @@
     "@types/node": "^22.15.0",
     "typescript": "^5.8.3",
     "vitest": "^3.1.4"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

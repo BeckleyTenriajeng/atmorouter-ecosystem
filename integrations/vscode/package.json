@@ -5,7 +5,7 @@
   "version": "0.1.0",
   "description": "Connect VS Code to the AtmoRouter AI gateway: live model picker, key check, and setup pointers for Copilot Chat, Continue, Cline, and Roo.",
   "license": "MIT",
-  "private": true,
+  "private": false,
   "repository": {
     "type": "git",
     "url": "https://github.com/BeckleyTenriajeng/atmorouter-ecosystem.git",
@@ -16,22 +16,63 @@
     "vscode": "^1.90.0",
     "node": ">=20"
   },
-  "categories": ["Machine Learning", "Other"],
-  "keywords": ["atmorouter", "openai-compatible", "anthropic", "claude", "llm"],
-  "activationEvents": ["onStartupFinished"],
+  "categories": [
+    "Machine Learning",
+    "Other"
+  ],
+  "keywords": [
+    "atmorouter",
+    "openai-compatible",
+    "anthropic",
+    "claude",
+    "llm"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
   "main": "./dist/extension.js",
   "contributes": {
     "commands": [
-      { "command": "atmorouter.setApiKey", "title": "AtmoRouter: Set API Key" },
-      { "command": "atmorouter.clearApiKey", "title": "AtmoRouter: Clear API Key" },
-      { "command": "atmorouter.checkKey", "title": "AtmoRouter: Check API Key" },
-      { "command": "atmorouter.pickModel", "title": "AtmoRouter: Pick Model" },
-      { "command": "atmorouter.copyBaseUrl", "title": "AtmoRouter: Copy Base URL" },
-      { "command": "atmorouter.copyModelId", "title": "AtmoRouter: Copy Model ID" },
-      { "command": "atmorouter.showSetup", "title": "AtmoRouter: Show Client Setup" },
-      { "command": "atmorouter.openDashboard", "title": "AtmoRouter: Open Usage Dashboard" },
-      { "command": "atmorouter.openCatalog", "title": "AtmoRouter: Open Model Catalog" },
-      { "command": "atmorouter.openHelperDocs", "title": "AtmoRouter: Open Helper Docs" }
+      {
+        "command": "atmorouter.setApiKey",
+        "title": "AtmoRouter: Set API Key"
+      },
+      {
+        "command": "atmorouter.clearApiKey",
+        "title": "AtmoRouter: Clear API Key"
+      },
+      {
+        "command": "atmorouter.checkKey",
+        "title": "AtmoRouter: Check API Key"
+      },
+      {
+        "command": "atmorouter.pickModel",
+        "title": "AtmoRouter: Pick Model"
+      },
+      {
+        "command": "atmorouter.copyBaseUrl",
+        "title": "AtmoRouter: Copy Base URL"
+      },
+      {
+        "command": "atmorouter.copyModelId",
+        "title": "AtmoRouter: Copy Model ID"
+      },
+      {
+        "command": "atmorouter.showSetup",
+        "title": "AtmoRouter: Show Client Setup"
+      },
+      {
+        "command": "atmorouter.openDashboard",
+        "title": "AtmoRouter: Open Usage Dashboard"
+      },
+      {
+        "command": "atmorouter.openCatalog",
+        "title": "AtmoRouter: Open Model Catalog"
+      },
+      {
+        "command": "atmorouter.openHelperDocs",
+        "title": "AtmoRouter: Open Helper Docs"
+      }
     ],
     "configuration": {
       "title": "AtmoRouter",
@@ -54,7 +95,7 @@
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "vitest run",
     "lint": "tsc -p tsconfig.json --noEmit",
-    "package": "npm run build && vsce package --no-dependencies --allow-missing-repository --out atmorouter-0.1.0.vsix"
+    "package": "npm run build && vsce package --no-dependencies --out atmorouter-0.1.0.vsix"
   },
   "devDependencies": {
     "@atmorouter/sdk": "workspace:*",

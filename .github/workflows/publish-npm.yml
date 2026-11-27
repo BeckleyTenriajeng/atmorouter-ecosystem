@@ -1,0 +1,111 @@
+name: Publish npm
+
+# Publishes @atmorouter/sdk, @atmorouter/cli, or n8n-nodes-atmorouter from a
+# version tag. Uses npm --provenance and OIDC (id-token: write).
+#
+# Do not push a release tag until one of these is in place:
+#   1. A granular NPM_TOKEN secret on this repo (required for a package's
+#      first publish; OIDC trusted publishing cannot create a new package), or
+#   2. A Trusted Publisher on the already-published package, pointing at this
+#      workflow filename (publish-npm.yml).
+# See PUBLISHING.md.
+
+on:
+  push:
+    tags:
+      - "sdk-v*"
+      - "cli-v*"
+      - "n8n-v*"
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: publish-npm-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          registry-url: https://registry.npmjs.org
+
+      - name: Require npm CLI that supports trusted publishing
+        run: |
+          set -euo pipefail
+          npm install -g npm@^11.5.1
+          node --version
+          npm --version
+
+      - name: Resolve package from tag
+        id: pack
+        run: |
+          set -euo pipefail
+          TAG="${GITHUB_REF_NAME}"
+          case "$TAG" in
+            sdk-v*)
+              DIR=packages/sdk
+              VERSION="${TAG#sdk-v}"
+              ;;
+            cli-v*)
+              DIR=packages/cli
+              VERSION="${TAG#cli-v}"
+              ;;
+            n8n-v*)
+              DIR=integrations/n8n
+              VERSION="${TAG#n8n-v}"
+              ;;
+            *)
+              echo "Unexpected tag: $TAG"
+              exit 1
+              ;;
+          esac
+          PKG_NAME="$(node -p "require('./${DIR}/package.json').name")"
+          PKG_VERSION="$(node -p "require('./${DIR}/package.json').version")"
+          if [ "$PKG_VERSION" != "$VERSION" ]; then
+            echo "Tag version '${VERSION}' does not match ${DIR}/package.json version '${PKG_VERSION}'."
+            exit 1
+          fi
+          echo "dir=${DIR}" >> "$GITHUB_OUTPUT"
+          echo "name=${PKG_NAME}" >> "$GITHUB_OUTPUT"
+          echo "version=${PKG_VERSION}" >> "$GITHUB_OUTPUT"
+          echo "Publishing ${PKG_NAME}@${PKG_VERSION} from ${DIR}"
+
+      - name: Install and build
+        run: |
+          set -euo pipefail
+          pnpm install
+          pnpm build
+
+      - name: Test and lint
+        run: |
+          set -euo pipefail
+          pnpm test
+          pnpm lint
+
+      - name: Pack with pnpm (rewrites workspace protocol) and publish with npm
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          set -euo pipefail
+          DIR="${{ steps.pack.outputs.dir }}"
+          cd "$DIR"
+          TARBALL="$(pnpm pack --pack-destination "$RUNNER_TEMP")"
+          echo "Packed ${TARBALL}"
+          # OIDC is tried first when id-token: write is granted. NODE_AUTH_TOKEN
+          # is only needed to create a brand-new package name.
+          npm publish "$TARBALL" --provenance --access public

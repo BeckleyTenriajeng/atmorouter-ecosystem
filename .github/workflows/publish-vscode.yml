@@ -1,0 +1,150 @@
+name: Publish VS Code extension
+
+# Packages the AtmoRouter extension and publishes it to the Visual Studio
+# Marketplace (vsce --oidc) and Open VSX (ovsx --trusted-publishing).
+#
+# Do not push a vscode-v* tag until the matching publisher is set up:
+#   - Marketplace: publisher ID "atmorouter" plus a Trusted Publishing policy
+#     for this repo and this workflow filename (publish-vscode.yml).
+#   - Open VSX: Eclipse account, signed Publisher Agreement, namespace
+#     "atmorouter". The first Open VSX version still needs an OVSX_PAT secret;
+#     later versions can use trusted publishing once a version exists.
+# See PUBLISHING.md.
+
+on:
+  push:
+    tags:
+      - "vscode-v*"
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: publish-vscode-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    outputs:
+      vsix: ${{ steps.pack.outputs.vsix }}
+      version: ${{ steps.pack.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: pnpm
+
+      - name: Resolve version from tag
+        id: ver
+        run: |
+          set -euo pipefail
+          TAG="${GITHUB_REF_NAME}"
+          VERSION="${TAG#vscode-v}"
+          PKG_VERSION="$(node -p "require('./integrations/vscode/package.json').version")"
+          PUBLISHER="$(node -p "require('./integrations/vscode/package.json').publisher")"
+          NAME="$(node -p "require('./integrations/vscode/package.json').name")"
+          if [ "$PKG_VERSION" != "$VERSION" ]; then
+            echo "Tag version '${VERSION}' does not match integrations/vscode/package.json version '${PKG_VERSION}'."
+            exit 1
+          fi
+          if [ "$PUBLISHER" != "atmorouter" ] || [ "$NAME" != "atmorouter" ]; then
+            echo "Expected publisher/name atmorouter/atmorouter, got ${PUBLISHER}/${NAME}"
+            exit 1
+          fi
+          echo "version=${PKG_VERSION}" >> "$GITHUB_OUTPUT"
+
+      - name: Install, build, test
+        run: |
+          set -euo pipefail
+          pnpm install
+          pnpm --filter atmorouter build
+          pnpm --filter atmorouter test
+          pnpm --filter atmorouter lint
+
+      - name: Package VSIX
+        id: pack
+        run: |
+          set -euo pipefail
+          cd integrations/vscode
+          VSIX="${{ github.workspace }}/atmorouter-${{ steps.ver.outputs.version }}.vsix"
+          pnpm exec vsce package --no-dependencies --out "$VSIX"
+          echo "vsix=${VSIX}" >> "$GITHUB_OUTPUT"
+          echo "version=${{ steps.ver.outputs.version }}" >> "$GITHUB_OUTPUT"
+          ls -la "$VSIX"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: atmorouter-vsix
+          path: ${{ steps.pack.outputs.vsix }}
+          if-no-files-found: error
+          retention-days: 14
+
+  marketplace:
+    needs: pack
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: atmorouter-vsix
+          path: "${{ runner.temp }}/vsix"
+
+      - name: Publish to Visual Studio Marketplace (OIDC)
+        working-directory: integrations/vscode
+        run: |
+          set -euo pipefail
+          VSIX="$(ls "${{ runner.temp }}/vsix"/*.vsix)"
+          npx --yes @vscode/vsce publish --oidc --packagePath "$VSIX"
+
+  openvsx:
+    needs: pack
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: atmorouter-vsix
+          path: "${{ runner.temp }}/vsix"
+
+      - name: Publish to Open VSX
+        env:
+          OVSX_PAT: ${{ secrets.OVSX_PAT }}
+        run: |
+          set -euo pipefail
+          VSIX="$(ls "${{ runner.temp }}/vsix"/*.vsix)"
+          # A personal token is required for the first version of an extension.
+          # After that, register a trusted publisher and omit OVSX_PAT.
+          if [ -n "${OVSX_PAT:-}" ]; then
+            npx --yes ovsx publish "$VSIX" --pat "$OVSX_PAT"
+          else
+            npx --yes ovsx publish "$VSIX" --trusted-publishing
+          fi
