@@ -219,11 +219,12 @@ Verification rules: https://docs.n8n.io/connect/create-nodes/build-your-node/ref
 
 The Marketplace contact field still uses the GitHub noreply address `182411926+BeckleyTenriajeng@users.noreply.github.com`. That is not a monitored inbox. **Do not open the PR until `contact` in `integrations/dify/manifest.yaml` is a real mailbox Sabriel reads** (for example `admin@atmorouter.dev`, if that mailbox is watched). Then rebuild the `.difypkg` and replace the file on the prepared branch.
 
-Prepared work (once the fork exists):
+Prepared work (already on GitHub, PR not opened):
 
-- Fork: `https://github.com/BeckleyTenriajeng/dify-plugins` (from `langgenius/dify-plugins`)
-- Branch: `add-atmorouter-0.1.0`
-- Path required by the Marketplace docs: `BeckleyTenriajeng/atmorouter/atmorouter-0.1.0.difypkg` (exactly one `.difypkg` in the PR)
+- Fork: https://github.com/BeckleyTenriajeng/dify-plugins (from `langgenius/dify-plugins`)
+- Branch: `add-atmorouter-0.1.0` (commit `59bf2bf`)
+- Path: `BeckleyTenriajeng/atmorouter/atmorouter-0.1.0.difypkg` (exactly one `.difypkg`, as required)
+- Compare (do not open until the contact email is fixed): https://github.com/langgenius/dify-plugins/compare/main...BeckleyTenriajeng:dify-plugins:add-atmorouter-0.1.0
 - Upstream docs: https://docs.dify.ai/en/develop-plugin/publishing/marketplace-listing/submit-plugin-to-marketplace
 - Requirements: https://github.com/langgenius/dify-plugins/blob/main/docs/plugin-submission-requirements.md
 - PR template: https://github.com/langgenius/dify-plugins/blob/main/.github/pull_request_template.md

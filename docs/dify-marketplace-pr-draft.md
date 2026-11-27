@@ -4,6 +4,7 @@ Do not open this PR until `integrations/dify/manifest.yaml` `contact` is a monit
 
 - Base: `langgenius/dify-plugins` `main`
 - Head: `BeckleyTenriajeng/dify-plugins` `add-atmorouter-0.1.0`
+- Compare: https://github.com/langgenius/dify-plugins/compare/main...BeckleyTenriajeng:dify-plugins:add-atmorouter-0.1.0
 - Title: `Add AtmoRouter model provider 0.1.0`
 
 Paste the following as the PR body (replace `CONTACT_EMAIL_HERE`).
