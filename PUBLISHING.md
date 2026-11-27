@@ -217,14 +217,14 @@ Verification rules: https://docs.n8n.io/connect/create-nodes/build-your-node/ref
 
 **Account:** GitHub `BeckleyTenriajeng` (this is already the `author` in `integrations/dify/manifest.yaml` and must match the PR author).
 
-The Marketplace contact field still uses the GitHub noreply address `182411926+BeckleyTenriajeng@users.noreply.github.com`. That is not a monitored inbox. **Do not open the PR until `contact` in `integrations/dify/manifest.yaml` is a real mailbox Sabriel reads** (for example `admin@atmorouter.dev`, if that mailbox is watched). Then rebuild the `.difypkg` and replace the file on the prepared branch.
+The manifest `contact` field is `admin@atmorouter.dev`. The Marketplace PR uses that address.
 
 Prepared work (already on GitHub, PR not opened):
 
 - Fork: https://github.com/BeckleyTenriajeng/dify-plugins (from `langgenius/dify-plugins`)
 - Branch: `add-atmorouter-0.1.0` (commit `59bf2bf`)
 - Path: `BeckleyTenriajeng/atmorouter/atmorouter-0.1.0.difypkg` (exactly one `.difypkg`, as required)
-- Compare (do not open until the contact email is fixed): https://github.com/langgenius/dify-plugins/compare/main...BeckleyTenriajeng:dify-plugins:add-atmorouter-0.1.0
+- Compare: https://github.com/langgenius/dify-plugins/compare/main...BeckleyTenriajeng:dify-plugins:add-atmorouter-0.1.0
 - Upstream docs: https://docs.dify.ai/en/develop-plugin/publishing/marketplace-listing/submit-plugin-to-marketplace
 - Requirements: https://github.com/langgenius/dify-plugins/blob/main/docs/plugin-submission-requirements.md
 - PR template: https://github.com/langgenius/dify-plugins/blob/main/.github/pull_request_template.md
@@ -241,6 +241,6 @@ When the email is fixed and the package is rebuilt, open a PR from `BeckleyTenri
 4. Create the Eclipse account, sign the Open VSX Publisher Agreement, create namespace `atmorouter`, and add `OVSX_PAT` (section 3).
 5. Push `vscode-v0.1.0` once 3 and 4 are ready; then switch Open VSX to trusted publishing.
 6. Submit `n8n-nodes-atmorouter` in the Creator Portal, including the walkthrough video (section 4).
-7. Put a monitored email in the Dify manifest `contact` field, rebuild the `.difypkg`, and open the prepared Marketplace PR (section 5).
+7. After the Dify Marketplace PR is opened, watch review comments and fix the package on the same branch if reviewers ask (section 5).
 
 No npm, VSCE, OVSX, or Dify CLI credentials were present on the build box when this checklist was written, and no release tags were pushed.

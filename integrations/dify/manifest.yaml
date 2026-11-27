@@ -29,7 +29,7 @@ meta:
     entrypoint: "main"
 privacy: "./PRIVACY.md"
 repo: https://github.com/BeckleyTenriajeng/atmorouter-ecosystem
-contact: 182411926+BeckleyTenriajeng@users.noreply.github.com
+contact: admin@atmorouter.dev
 network:
   domains:
     - atmorouter.dev

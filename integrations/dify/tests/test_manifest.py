@@ -8,6 +8,7 @@ class ManifestTests(unittest.TestCase):
     def test_manifest_author_and_runner(self):
         text = (ROOT / "manifest.yaml").read_text(encoding="utf-8")
         self.assertIn('author: "BeckleyTenriajeng"', text)
+        self.assertIn("contact: admin@atmorouter.dev", text)
         self.assertIn('name: "atmorouter"', text)
         self.assertIn("3.12", text)
         self.assertIn('privacy: "./PRIVACY.md"', text)

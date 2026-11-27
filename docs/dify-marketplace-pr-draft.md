@@ -1,13 +1,6 @@
-# Dify Marketplace PR draft
+# Dify Marketplace PR body
 
-Do not open this PR until `integrations/dify/manifest.yaml` `contact` is a monitored email and the `.difypkg` on the fork branch has been rebuilt from that manifest.
-
-- Base: `langgenius/dify-plugins` `main`
-- Head: `BeckleyTenriajeng/dify-plugins` `add-atmorouter-0.1.0`
-- Compare: https://github.com/langgenius/dify-plugins/compare/main...BeckleyTenriajeng:dify-plugins:add-atmorouter-0.1.0
-- Title: `Add AtmoRouter model provider 0.1.0`
-
-Paste the following as the PR body (replace `CONTACT_EMAIL_HERE`).
+Submitted to `langgenius/dify-plugins` from `BeckleyTenriajeng/dify-plugins` branch `add-atmorouter-0.1.0`. Title: `Add AtmoRouter model provider 0.1.0`.
 
 ---
 
@@ -19,7 +12,7 @@ Paste the following as the PR body (replace `CONTACT_EMAIL_HERE`).
 - **Plugin name**: atmorouter
 - **Version**: 0.1.0
 - **Source repository**: https://github.com/BeckleyTenriajeng/atmorouter-ecosystem/tree/main/integrations/dify
-- **Contact**: CONTACT_EMAIL_HERE
+- **Contact**: admin@atmorouter.dev
 
 ## Submission type
 
@@ -66,5 +59,5 @@ The marketplace toolkit reported 0 blocking failures. Expected warnings include 
 
 - `author` is `BeckleyTenriajeng` to match the GitHub account opening this PR.
 - Manifest `repo` is https://github.com/BeckleyTenriajeng/atmorouter-ecosystem (plugin source lives in `integrations/dify`).
-- Before opening: replace the GitHub noreply `contact` with a monitored email and rebuild the `.difypkg`.
-- Testing on Dify Community Edition / Dify Cloud still needs to be confirmed by the maintainer; leave that checkbox unchecked until that is done.
+- Manifest `contact` is `admin@atmorouter.dev`.
+- Unit tests in `integrations/dify/tests` passed locally. The plugin has not yet been installed on Dify Community Edition or Dify Cloud, so that required-check box is left unchecked.

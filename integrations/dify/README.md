@@ -23,7 +23,7 @@ This branded plugin pre-fills that base URL and documents AtmoRouter catalog IDs
 2. In a self-hosted Dify instance, open **Plugins → Install Plugin → Local file** and upload the `.difypkg`.
 3. Add an AtmoRouter model. Keep the default API Base URL `https://atmorouter.dev/v1`, paste your `ar-` key, and enter an exact catalog model id (for example `zai/glm-5.3` or `cc/claude-sonnet-5-5`). Confirm the id is still listed at https://atmorouter.dev/models.
 
-This repository does not submit the plugin to the Dify Marketplace as part of everyday work. The `author` field is `BeckleyTenriajeng`, which must match the GitHub handle used if a Marketplace PR is opened later. Replace the `contact` email in `manifest.yaml` with a monitored address before submitting.
+This repository does not submit the plugin to the Dify Marketplace as part of everyday work. The `author` field is `BeckleyTenriajeng`, which must match the GitHub handle used for a Marketplace PR. The manifest `contact` address is `admin@atmorouter.dev`.
 
 ## License
 
