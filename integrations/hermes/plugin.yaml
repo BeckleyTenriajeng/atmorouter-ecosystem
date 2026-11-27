@@ -1,0 +1,5 @@
+name: atmorouter
+kind: model-provider
+version: 0.1.2
+description: AtmoRouter — one OpenAI-compatible API key for models in the live catalog
+author: AtmoRouter

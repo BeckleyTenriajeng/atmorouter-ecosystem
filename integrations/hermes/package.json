@@ -1,0 +1,10 @@
+{
+  "name": "@atmorouter/hermes-plugin",
+  "private": true,
+  "version": "0.1.2",
+  "description": "Hermes Agent model-provider plugin for AtmoRouter",
+  "license": "MIT",
+  "scripts": {
+    "test": "python3 -m unittest discover -s tests -v"
+  }
+}

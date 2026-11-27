@@ -8,6 +8,8 @@ importers:
 
   .: {}
 
+  integrations/hermes: {}
+
   packages/cli:
     dependencies:
       '@atmorouter/sdk':
