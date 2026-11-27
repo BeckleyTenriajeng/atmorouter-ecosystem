@@ -1,0 +1,48 @@
+{
+  "name": "n8n-nodes-atmorouter",
+  "version": "0.1.0",
+  "description": "n8n community node for the AtmoRouter OpenAI-compatible gateway",
+  "license": "MIT",
+  "keywords": [
+    "n8n-community-node-package",
+    "atmorouter",
+    "openai-compatible"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/AtmoRouterApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/AtmoRouter/AtmoRouter.node.js"
+    ]
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && node scripts/copy-static.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BeckleyTenriajeng/atmorouter-ecosystem.git",
+    "directory": "integrations/n8n"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "n8n-workflow": "^1.82.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4"
+  }
+}

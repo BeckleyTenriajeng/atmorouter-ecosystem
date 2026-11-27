@@ -49,7 +49,7 @@ curl https://atmorouter.dev/v1/chat/completions \
 | [`packages/sdk`](packages/sdk) | Ready | TypeScript SDK for the gateway |
 | [`packages/cli`](packages/cli) | Ready | Thin MIT CLI (`models`, `check-key`) |
 | [`integrations/vscode`](integrations/vscode) | Ready (local .vsix, not published) | VS Code / Open VSX extension (not yet published to the marketplaces) |
-| [`integrations/n8n`](integrations/n8n) | Planned in this repo | Community node (not submitted for n8n verification) |
+| [`integrations/n8n`](integrations/n8n) | Ready (not published) | Community node (not submitted for n8n verification) |
 | [`integrations/dify`](integrations/dify) | Planned in this repo | Model-provider plugin (not submitted to the Dify Marketplace) |
 | [`integrations/hermes`](integrations/hermes) | Ready | Hermes Agent model-provider plugin |
 | [`integrations/flowise`](integrations/flowise) | Planned in this repo | Docs plus a reference node for community forks |
