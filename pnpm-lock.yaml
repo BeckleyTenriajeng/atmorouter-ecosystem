@@ -8,6 +8,8 @@ importers:
 
   .: {}
 
+  integrations/dify: {}
+
   integrations/hermes: {}
 
   integrations/n8n:

@@ -1,0 +1,35 @@
+version: 0.1.0
+type: plugin
+author: "BeckleyTenriajeng"
+name: "atmorouter"
+label:
+  en_US: "AtmoRouter"
+description:
+  en_US: "AtmoRouter OpenAI-compatible model provider. Use live catalog IDs such as zai/glm-5.3 or cc/claude-sonnet-5-5."
+created_at: "2026-11-27T14:00:00Z"
+icon: icon.svg
+resource:
+  memory: 1048576
+  permission:
+    model:
+      enabled: true
+      llm: true
+plugins:
+  models:
+    - "provider/atmorouter.yaml"
+meta:
+  version: 0.0.1
+  arch:
+    - "amd64"
+    - "arm64"
+  minimum_dify_version: "1.0.0"
+  runner:
+    language: "python"
+    version: "3.12"
+    entrypoint: "main"
+privacy: "./PRIVACY.md"
+repo: https://github.com/BeckleyTenriajeng/atmorouter-ecosystem
+contact: 182411926+BeckleyTenriajeng@users.noreply.github.com
+network:
+  domains:
+    - atmorouter.dev

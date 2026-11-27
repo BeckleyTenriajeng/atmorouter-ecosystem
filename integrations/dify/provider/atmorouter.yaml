@@ -1,0 +1,67 @@
+provider: atmorouter
+label:
+  en_US: AtmoRouter
+description:
+  en_US: OpenAI-compatible gateway at https://atmorouter.dev/v1. Enter an exact model id from the live catalog.
+icon_small:
+  en_US: icon.svg
+icon_large:
+  en_US: icon.svg
+background: "#0f172a"
+help:
+  title:
+    en_US: AtmoRouter catalog
+  url:
+    en_US: https://atmorouter.dev/models
+supported_model_types:
+  - llm
+configurate_methods:
+  - customizable-model
+model_credential_schema:
+  model:
+    label:
+      en_US: Model Name
+    placeholder:
+      en_US: Exact catalog id, e.g. zai/glm-5.3
+  credential_form_schemas:
+    - variable: api_key
+      label:
+        en_US: API Key
+      type: secret-input
+      required: true
+      placeholder:
+        en_US: ar-…
+    - variable: endpoint_url
+      label:
+        en_US: API Base URL
+      type: text-input
+      required: true
+      default: https://atmorouter.dev/v1
+      placeholder:
+        en_US: https://atmorouter.dev/v1
+    - variable: mode
+      label:
+        en_US: Completion mode
+      type: select
+      required: false
+      default: chat
+      options:
+        - value: chat
+          label:
+            en_US: Chat
+        - value: completion
+          label:
+            en_US: Completion
+    - variable: context_size
+      label:
+        en_US: Model context size
+      type: text-input
+      required: false
+      default: "128000"
+      placeholder:
+        en_US: "128000"
+extra:
+  python:
+    provider_source: provider/atmorouter.py
+    model_sources:
+      - models/llm/llm.py
