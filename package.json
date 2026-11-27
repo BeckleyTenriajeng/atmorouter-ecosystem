@@ -1,0 +1,25 @@
+{
+  "name": "atmorouter-ecosystem",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Open-source integrations, SDK, CLI, and docs for the AtmoRouter AI gateway",
+  "license": "MIT",
+  "packageManager": "pnpm@10.15.1",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "pnpm -r --if-present build",
+    "test": "pnpm -r --if-present test",
+    "lint": "pnpm -r --if-present lint",
+    "typecheck": "pnpm -r --if-present typecheck"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BeckleyTenriajeng/atmorouter-ecosystem.git"
+  },
+  "homepage": "https://github.com/BeckleyTenriajeng/atmorouter-ecosystem",
+  "bugs": {
+    "url": "https://github.com/BeckleyTenriajeng/atmorouter-ecosystem/issues"
+  }
+}
