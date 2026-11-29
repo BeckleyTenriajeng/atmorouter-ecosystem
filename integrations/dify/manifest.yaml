@@ -8,6 +8,8 @@ description:
   en_US: "AtmoRouter OpenAI-compatible model provider. Use live catalog IDs such as zai/glm-5.3 or cc/claude-sonnet-5-5."
 created_at: "2026-11-27T14:00:00Z"
 icon: icon.svg
+tags:
+  - "llm"
 resource:
   memory: 1048576
   permission:
