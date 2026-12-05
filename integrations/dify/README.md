@@ -2,7 +2,7 @@
 
 A model-provider plugin that points Dify at the [AtmoRouter](https://atmorouter.dev) OpenAI-compatible endpoint.
 
-Source repository: https://github.com/BeckleyTenriajeng/atmorouter-ecosystem (this plugin lives in `integrations/dify`).
+Source repository: https://github.com/atmorouterdev/atmorouter-ecosystem (this plugin lives in `integrations/dify`).
 
 Dify already ships [`langgenius/openai_api_compatible`](https://marketplace.dify.ai/plugin/langgenius/openai_api_compatible). You can use that official plugin today with:
 

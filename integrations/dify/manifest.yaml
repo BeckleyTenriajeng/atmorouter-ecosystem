@@ -9,7 +9,7 @@ description:
 created_at: "2026-11-27T14:00:00Z"
 icon: icon.svg
 tags:
-  - "llm"
+  - "other"
 resource:
   memory: 1048576
   permission:
@@ -30,7 +30,7 @@ meta:
     version: "3.12"
     entrypoint: "main"
 privacy: "./PRIVACY.md"
-repo: https://github.com/BeckleyTenriajeng/atmorouter-ecosystem
+repo: https://github.com/atmorouterdev/atmorouter-ecosystem
 contact: admin@atmorouter.dev
 network:
   domains:
